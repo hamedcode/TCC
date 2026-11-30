@@ -19,103 +19,7 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇨🇭 Switzerland - 11/22 @Config724
-  type: vless
-  server: mirror.embrofree.org
-  port: 443
-  uuid: 713142c9-ad09-4894-b35c-645423f3f6c9
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28
-    short-id: ''
-  servername: dl-cdn.alpinelinux.org
-  client-fingerprint: firefox
 - name: 🇺🇸 United States - 11/22 @Config724
-  type: trojan
-  server: 167.82.64.7
-  port: 443
-  password: mitivpn
-  udp: true
-  network: ws
-  ws-opts:
-    path: ?28
-    headers:
-      Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-  sni: steamstatic.com
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/22 @Config724 2
-  type: trojan
-  server: 199.232.78.160
-  port: 443
-  password: mitivpn
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-  sni: steamstatic.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/22 @Config724 3
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/22 @Config724 4
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/22 @Config724 5
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/22 @Config724 6
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/22 @Config724 7
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -536,20 +440,100 @@ proxies:
     headers:
       Host:
       - play.googleapis.com
+- name: 🇺🇸 United States - 11/29 @Config724 2
+  type: ss
+  server: 185.215.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States - 11/29 @Config724 3
+  type: vless
+  server: ipfast.kingmna.com
+  port: 443
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: fraboijji.global.ssl.fastly.net.
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+- name: 🇺🇸 United States - 11/29 @Config724 4
+  type: vless
+  server: ipfast.kingmna.com
+  port: 443
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: netherji.global.ssl.fastly.net.
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  client-fingerprint: ios
+- name: 🇺🇸 United States - 11/29 @Config724 5
+  type: vless
+  server: ipfast.kingmna.com
+  port: 443
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: finalnsdger.global.ssl.fastly.net.
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  client-fingerprint: chrome
+- name: 🇺🇸 United States - 11/29 @Config724 6
+  type: vless
+  server: ipfast.kingmna.com
+  port: 443
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: nazunidi375.global.ssl.fastly.net.
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+- name: 🇺🇸 United States - 11/29 @Config724 7
+  type: vless
+  server: ipfast.kingmna.com
+  port: 443
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  udp: true
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: abazsaargozashteh.com
+    mode: auto
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+- name: 🇫🇮 Finland - 11/29 @Config724
+  type: vless
+  server: 94.237.100.66
+  port: 443
+  uuid: 856ddc7d-8d08-47d8-8a6b-eb7693653fc8
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 9Ibwd-bQncO3Me_cbkSdttcSLOJW16MBGYGx2VHUlwI
+    short-id: ad429430
+  servername: www.ormilabs.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇨🇭 Switzerland - 11/22 @Config724
   - 🇺🇸 United States - 11/22 @Config724
-  - 🇺🇸 United States - 11/22 @Config724 2
-  - 🇺🇸 United States - 11/22 @Config724 3
-  - 🇺🇸 United States - 11/22 @Config724 4
-  - 🇺🇸 United States - 11/22 @Config724 5
-  - 🇺🇸 United States - 11/22 @Config724 6
-  - 🇺🇸 United States - 11/22 @Config724 7
   - 🇸🇪 Sweden - 11/22 @Config724
   - 🇺🇸 United States - 11/23 @Config724
   - 🇺🇸 United States - 11/23 @Config724 2
@@ -591,17 +575,17 @@ proxy-groups:
   - 🇩🇪 Germany - 11/29 @Config724
   - 🇩🇪 Germany - 11/29 @Config724 2
   - 🇬🇧 United Kingdom - 11/29 @Config724 2
+  - 🇺🇸 United States - 11/29 @Config724 2
+  - 🇺🇸 United States - 11/29 @Config724 3
+  - 🇺🇸 United States - 11/29 @Config724 4
+  - 🇺🇸 United States - 11/29 @Config724 5
+  - 🇺🇸 United States - 11/29 @Config724 6
+  - 🇺🇸 United States - 11/29 @Config724 7
+  - 🇫🇮 Finland - 11/29 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇨🇭 Switzerland - 11/22 @Config724
   - 🇺🇸 United States - 11/22 @Config724
-  - 🇺🇸 United States - 11/22 @Config724 2
-  - 🇺🇸 United States - 11/22 @Config724 3
-  - 🇺🇸 United States - 11/22 @Config724 4
-  - 🇺🇸 United States - 11/22 @Config724 5
-  - 🇺🇸 United States - 11/22 @Config724 6
-  - 🇺🇸 United States - 11/22 @Config724 7
   - 🇸🇪 Sweden - 11/22 @Config724
   - 🇺🇸 United States - 11/23 @Config724
   - 🇺🇸 United States - 11/23 @Config724 2
@@ -643,6 +627,13 @@ proxy-groups:
   - 🇩🇪 Germany - 11/29 @Config724
   - 🇩🇪 Germany - 11/29 @Config724 2
   - 🇬🇧 United Kingdom - 11/29 @Config724 2
+  - 🇺🇸 United States - 11/29 @Config724 2
+  - 🇺🇸 United States - 11/29 @Config724 3
+  - 🇺🇸 United States - 11/29 @Config724 4
+  - 🇺🇸 United States - 11/29 @Config724 5
+  - 🇺🇸 United States - 11/29 @Config724 6
+  - 🇺🇸 United States - 11/29 @Config724 7
+  - 🇫🇮 Finland - 11/29 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
