@@ -19,19 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇺🇸 United States - 11/22 @Config724
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
 - name: 🇸🇪 Sweden - 11/22 @Config724
   type: ss
   server: 213.176.92.148
@@ -527,13 +514,21 @@ proxies:
   servername: www.ormilabs.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- name: 🇫🇮 Finland - 11/30 @Config724
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  servername: hy.cksurge.ir
+  client-fingerprint: edge
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇺🇸 United States - 11/22 @Config724
   - 🇸🇪 Sweden - 11/22 @Config724
   - 🇺🇸 United States - 11/23 @Config724
   - 🇺🇸 United States - 11/23 @Config724 2
@@ -582,10 +577,10 @@ proxy-groups:
   - 🇺🇸 United States - 11/29 @Config724 6
   - 🇺🇸 United States - 11/29 @Config724 7
   - 🇫🇮 Finland - 11/29 @Config724
+  - 🇫🇮 Finland - 11/30 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇺🇸 United States - 11/22 @Config724
   - 🇸🇪 Sweden - 11/22 @Config724
   - 🇺🇸 United States - 11/23 @Config724
   - 🇺🇸 United States - 11/23 @Config724 2
@@ -634,6 +629,7 @@ proxy-groups:
   - 🇺🇸 United States - 11/29 @Config724 6
   - 🇺🇸 United States - 11/29 @Config724 7
   - 🇫🇮 Finland - 11/29 @Config724
+  - 🇫🇮 Finland - 11/30 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
