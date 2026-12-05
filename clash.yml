@@ -19,167 +19,7 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇸🇪 Sweden - 11/22 @Config724
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇺🇸 United States - 11/23 @Config724
-  type: trojan
-  server: 199.232.78.160
-  port: 443
-  password: mitivpn
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-  sni: steamstatic.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 2
-  type: trojan
-  server: 167.82.64.7
-  port: 443
-  password: mitivpn
-  udp: true
-  network: ws
-  ws-opts:
-    path: ?28
-    headers:
-      Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-  sni: steamstatic.com
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 3
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 4
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 5
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 6
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 7
-  type: trojan
-  server: ipfast.kingmna.com
-  port: 443
-  password: GBEqN2BggZfFExc5pTTHUA
-  udp: true
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-- name: 🇺🇸 United States - 11/23 @Config724 8
-  type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇬🇧 United Kingdom - 11/23 @Config724
-  type: vless
-  server: edge.bookmai.com
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇺🇸 United States - 11/23 @Config724 9
-  type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇺🇸 United States - 11/24 @Config724
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: aes-128-gcm
-  udp: true
 - name: 🇺🇸 United States - 11/25 @Config724
-  type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇺🇸 United States - 11/25 @Config724 2
-  type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇨🇦 Canada - 11/25 @Config724
-  type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇺🇸 United States - 11/25 @Config724 3
   type: trojan
   server: 66.163.127.9
   port: 443
@@ -202,7 +42,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
-- name: 🇨🇦 Canada - 11/25 @Config724 2
+- name: 🇨🇦 Canada - 11/25 @Config724
   type: trojan
   server: 208.69.78.33
   port: 443
@@ -523,31 +363,168 @@ proxies:
   tls: true
   servername: hy.cksurge.ir
   client-fingerprint: edge
+- name: 🇵🇱 Poland - 12/04 @Config724
+  type: vless
+  server: 87.199.205.28
+  port: 443
+  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
+    short-id: ef1d3554c652a436
+  servername: vkvd754.okcdn.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 Germany - 12/04 @Config724
+  type: vless
+  server: 204.11.2.50
+  port: 4423
+  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.KlcoulekyxMmL2rjTgsD11-kuDIazvapIUX4Viaxi1E
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: duny.com
+  flow: xtls-rprx-vision
+- name: 🇷🇺 Russia - 12/04 @Config724
+  type: vless
+  server: 176.108.245.73
+  port: 443
+  uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  servername: pawuk.belka.tv
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: 🇮🇷 Iran - 12/04 @Config724
+  type: vless
+  server: login.arakphone.ir
+  port: 35500
+  uuid: e253d554-8b82-480f-9bee-1a42d6fd89d6
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.vnvdJ16pdYG_NTECUC50iy6xAXTO40gx1wePMbtbChs
+  tls: true
+  reality-opts:
+    public-key: 6rCDsqbwWO8r_lCOt2ufZcsL3AKwiXOC-1NReFvm3Ts
+    short-id: eee19e4536499094
+  servername: aparat.com
+  client-fingerprint: chrome
+- name: 🇮🇷 Iran - 12/04 @Config724 2
+  type: vless
+  server: login.arakphone.ir
+  port: 35700
+  uuid: e253d554-8b82-480f-9bee-1a42d6fd89d6
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.dsDDmDKJKgThF6AAP3iqzrHcEvmEJYUzMjxSjiUjox8
+  tls: true
+  reality-opts:
+    public-key: f8e7U845RGKpmyytOFJDyX-5lIKGQ_m2hGNyxoOIMho
+    short-id: 4bd6ece62655eaca
+  servername: aparat.com
+  client-fingerprint: chrome
+- name: 🇬🇧 United Kingdom - 12/05 @Config724
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇳🇱 The Netherlands - 12/05 @Config724
+  type: vless
+  server: 94.228.222.89
+  port: 443
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇬🇧 United Kingdom - 12/05 @Config724 2
+  type: ss
+  server: 13.135.247.233
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/05 @Config724 3
+  type: ss
+  server: 18.134.246.224
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪 Germany - 12/05 @Config724
+  type: ss
+  server: 35.158.143.139
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/05 @Config724 4
+  type: ss
+  server: 13.40.153.225
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/05 @Config724 5
+  type: ss
+  server: 13.135.66.202
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇨🇦 Canada - 12/05 @Config724
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇧🇬 Bulgaria - 12/05 @Config724
+  type: vless
+  server: vpn-770e.ch1.wcloud.pw
+  port: 443
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: EfgXW2AT1bf72cEjUQKSsmozLernywJjNf0V22ywJ00
+    short-id: c7ea1fdea549eb75
+  servername: vpn-770e.ch1.wcloud.pw
+  client-fingerprint: chrome
+- name: 🇦🇺 Australia - 12/05 @Config724
+  type: vless
+  server: 45.15.186.177
+  port: 23545
+  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇸🇪 Sweden - 11/22 @Config724
-  - 🇺🇸 United States - 11/23 @Config724
-  - 🇺🇸 United States - 11/23 @Config724 2
-  - 🇺🇸 United States - 11/23 @Config724 3
-  - 🇺🇸 United States - 11/23 @Config724 4
-  - 🇺🇸 United States - 11/23 @Config724 5
-  - 🇺🇸 United States - 11/23 @Config724 6
-  - 🇺🇸 United States - 11/23 @Config724 7
-  - 🇺🇸 United States - 11/23 @Config724 8
-  - 🇬🇧 United Kingdom - 11/23 @Config724
-  - 🇺🇸 United States - 11/23 @Config724 9
-  - 🇺🇸 United States - 11/24 @Config724
   - 🇺🇸 United States - 11/25 @Config724
-  - 🇺🇸 United States - 11/25 @Config724 2
-  - 🇨🇦 Canada - 11/25 @Config724
-  - 🇺🇸 United States - 11/25 @Config724 3
   - 🇺🇦 Ukraine - 11/25 @Config724
   - 🇪🇸 Spain - 11/25 @Config724
-  - 🇨🇦 Canada - 11/25 @Config724 2
+  - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
   - 🇺🇸 United States - 11/26 @Config724 2
   - 🇮🇪 Ireland - 11/26 @Config724
@@ -578,28 +555,28 @@ proxy-groups:
   - 🇺🇸 United States - 11/29 @Config724 7
   - 🇫🇮 Finland - 11/29 @Config724
   - 🇫🇮 Finland - 11/30 @Config724
+  - 🇵🇱 Poland - 12/04 @Config724
+  - 🇩🇪 Germany - 12/04 @Config724
+  - 🇷🇺 Russia - 12/04 @Config724
+  - 🇮🇷 Iran - 12/04 @Config724
+  - 🇮🇷 Iran - 12/04 @Config724 2
+  - 🇬🇧 United Kingdom - 12/05 @Config724
+  - 🇳🇱 The Netherlands - 12/05 @Config724
+  - 🇬🇧 United Kingdom - 12/05 @Config724 2
+  - 🇬🇧 United Kingdom - 12/05 @Config724 3
+  - 🇩🇪 Germany - 12/05 @Config724
+  - 🇬🇧 United Kingdom - 12/05 @Config724 4
+  - 🇬🇧 United Kingdom - 12/05 @Config724 5
+  - 🇨🇦 Canada - 12/05 @Config724
+  - 🇧🇬 Bulgaria - 12/05 @Config724
+  - 🇦🇺 Australia - 12/05 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇸🇪 Sweden - 11/22 @Config724
-  - 🇺🇸 United States - 11/23 @Config724
-  - 🇺🇸 United States - 11/23 @Config724 2
-  - 🇺🇸 United States - 11/23 @Config724 3
-  - 🇺🇸 United States - 11/23 @Config724 4
-  - 🇺🇸 United States - 11/23 @Config724 5
-  - 🇺🇸 United States - 11/23 @Config724 6
-  - 🇺🇸 United States - 11/23 @Config724 7
-  - 🇺🇸 United States - 11/23 @Config724 8
-  - 🇬🇧 United Kingdom - 11/23 @Config724
-  - 🇺🇸 United States - 11/23 @Config724 9
-  - 🇺🇸 United States - 11/24 @Config724
   - 🇺🇸 United States - 11/25 @Config724
-  - 🇺🇸 United States - 11/25 @Config724 2
-  - 🇨🇦 Canada - 11/25 @Config724
-  - 🇺🇸 United States - 11/25 @Config724 3
   - 🇺🇦 Ukraine - 11/25 @Config724
   - 🇪🇸 Spain - 11/25 @Config724
-  - 🇨🇦 Canada - 11/25 @Config724 2
+  - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
   - 🇺🇸 United States - 11/26 @Config724 2
   - 🇮🇪 Ireland - 11/26 @Config724
@@ -630,6 +607,21 @@ proxy-groups:
   - 🇺🇸 United States - 11/29 @Config724 7
   - 🇫🇮 Finland - 11/29 @Config724
   - 🇫🇮 Finland - 11/30 @Config724
+  - 🇵🇱 Poland - 12/04 @Config724
+  - 🇩🇪 Germany - 12/04 @Config724
+  - 🇷🇺 Russia - 12/04 @Config724
+  - 🇮🇷 Iran - 12/04 @Config724
+  - 🇮🇷 Iran - 12/04 @Config724 2
+  - 🇬🇧 United Kingdom - 12/05 @Config724
+  - 🇳🇱 The Netherlands - 12/05 @Config724
+  - 🇬🇧 United Kingdom - 12/05 @Config724 2
+  - 🇬🇧 United Kingdom - 12/05 @Config724 3
+  - 🇩🇪 Germany - 12/05 @Config724
+  - 🇬🇧 United Kingdom - 12/05 @Config724 4
+  - 🇬🇧 United Kingdom - 12/05 @Config724 5
+  - 🇨🇦 Canada - 12/05 @Config724
+  - 🇧🇬 Bulgaria - 12/05 @Config724
+  - 🇦🇺 Australia - 12/05 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
