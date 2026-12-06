@@ -19,15 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇺🇸 United States - 11/25 @Config724
-  type: trojan
-  server: 66.163.127.9
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  sni: resources.indyourperfectremotetechjobfromthecomfortofhome.com
-  client-fingerprint: chrome
-  skip-cert-verify: false
 - name: 🇺🇦 Ukraine - 11/25 @Config724
   type: ss
   server: 185.164.175.81
@@ -515,13 +506,21 @@ proxies:
   servername: fi-1.udpstream.shop
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 🇬🇧 United Kingdom - 12/05 @Config724 6
+  type: vless
+  server: 136.148.83.69
+  port: 443
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+  udp: true
+  tls: true
+  servername: szqbx-ru-77dc.my-fade.cloud
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇺🇸 United States - 11/25 @Config724
   - 🇺🇦 Ukraine - 11/25 @Config724
   - 🇪🇸 Spain - 11/25 @Config724
   - 🇨🇦 Canada - 11/25 @Config724
@@ -570,10 +569,10 @@ proxy-groups:
   - 🇨🇦 Canada - 12/05 @Config724
   - 🇧🇬 Bulgaria - 12/05 @Config724
   - 🇦🇺 Australia - 12/05 @Config724
+  - 🇬🇧 United Kingdom - 12/05 @Config724 6
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇺🇸 United States - 11/25 @Config724
   - 🇺🇦 Ukraine - 11/25 @Config724
   - 🇪🇸 Spain - 11/25 @Config724
   - 🇨🇦 Canada - 11/25 @Config724
@@ -622,6 +621,7 @@ proxy-groups:
   - 🇨🇦 Canada - 12/05 @Config724
   - 🇧🇬 Bulgaria - 12/05 @Config724
   - 🇦🇺 Australia - 12/05 @Config724
+  - 🇬🇧 United Kingdom - 12/05 @Config724 6
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
