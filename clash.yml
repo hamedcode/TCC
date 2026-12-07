@@ -19,13 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇺🇦 Ukraine - 11/25 @Config724
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇪🇸 Spain - 11/25 @Config724
   type: ss
   server: 108.181.121.170
@@ -515,13 +508,19 @@ proxies:
   tls: true
   servername: szqbx-ru-77dc.my-fade.cloud
   client-fingerprint: chrome
+- name: 🇩🇪 Germany - 12/06 @Config724
+  type: ss
+  server: 8.209.119.127
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇺🇦 Ukraine - 11/25 @Config724
   - 🇪🇸 Spain - 11/25 @Config724
   - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
@@ -570,10 +569,10 @@ proxy-groups:
   - 🇧🇬 Bulgaria - 12/05 @Config724
   - 🇦🇺 Australia - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724 6
+  - 🇩🇪 Germany - 12/06 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇺🇦 Ukraine - 11/25 @Config724
   - 🇪🇸 Spain - 11/25 @Config724
   - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
@@ -622,6 +621,7 @@ proxy-groups:
   - 🇧🇬 Bulgaria - 12/05 @Config724
   - 🇦🇺 Australia - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724 6
+  - 🇩🇪 Germany - 12/06 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
