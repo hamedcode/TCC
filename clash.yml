@@ -19,13 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇪🇸 Spain - 11/25 @Config724
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
 - name: 🇨🇦 Canada - 11/25 @Config724
   type: trojan
   server: 208.69.78.33
@@ -515,13 +508,27 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
+- name: 🇬🇧 United Kingdom - 12/08 @Config724
+  type: vless
+  server: nl-egl-1.opentun.net
+  port: 8443
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇪🇸 Spain - 11/25 @Config724
   - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
   - 🇺🇸 United States - 11/26 @Config724 2
@@ -570,10 +577,10 @@ proxy-groups:
   - 🇦🇺 Australia - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724 6
   - 🇩🇪 Germany - 12/06 @Config724
+  - 🇬🇧 United Kingdom - 12/08 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇪🇸 Spain - 11/25 @Config724
   - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
   - 🇺🇸 United States - 11/26 @Config724 2
@@ -622,6 +629,7 @@ proxy-groups:
   - 🇦🇺 Australia - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724 6
   - 🇩🇪 Germany - 12/06 @Config724
+  - 🇬🇧 United Kingdom - 12/08 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
