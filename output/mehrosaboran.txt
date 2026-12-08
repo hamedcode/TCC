@@ -1,2 +1,0 @@
-vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%40mehrosaboran
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2YmZJRW84WnlKeWNEUnhI@52.236.66.41:443#%40mehrosaboran
