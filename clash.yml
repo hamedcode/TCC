@@ -19,23 +19,7 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇨🇦 Canada - 11/25 @Config724
-  type: trojan
-  server: 208.69.78.33
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  sni: courses.yourultimateprofessionalcareerhub.com
-  skip-cert-verify: false
 - name: 🇺🇸 United States - 11/26 @Config724
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: aes-128-gcm
-  udp: true
-- name: 🇺🇸 United States - 11/26 @Config724 2
   type: ss
   server: 135.148.42.13
   port: 8388
@@ -523,15 +507,39 @@ proxies:
     short-id: be7988e8
   servername: www.bing.com
   client-fingerprint: chrome
+- name: 🇷🇺 Russia - 12/08 @Config724
+  type: vless
+  server: 147.45.61.144
+  port: 443
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+  servername: s2.frenchymyrsep.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇺🇸 United States - 12/08 @Config724
+  type: vless
+  server: 193.233.199.233
+  port: 8443
+  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M
+    short-id: 5f72ca3cb6ccd3f7
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
-  - 🇺🇸 United States - 11/26 @Config724 2
   - 🇮🇪 Ireland - 11/26 @Config724
   - 🇬🇧 United Kingdom - 11/26 @Config724
   - 🇩🇪 Germany - 11/26 @Config724
@@ -578,12 +586,12 @@ proxy-groups:
   - 🇬🇧 United Kingdom - 12/05 @Config724 6
   - 🇩🇪 Germany - 12/06 @Config724
   - 🇬🇧 United Kingdom - 12/08 @Config724
+  - 🇷🇺 Russia - 12/08 @Config724
+  - 🇺🇸 United States - 12/08 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇨🇦 Canada - 11/25 @Config724
   - 🇺🇸 United States - 11/26 @Config724
-  - 🇺🇸 United States - 11/26 @Config724 2
   - 🇮🇪 Ireland - 11/26 @Config724
   - 🇬🇧 United Kingdom - 11/26 @Config724
   - 🇩🇪 Germany - 11/26 @Config724
@@ -630,6 +638,8 @@ proxy-groups:
   - 🇬🇧 United Kingdom - 12/05 @Config724 6
   - 🇩🇪 Germany - 12/06 @Config724
   - 🇬🇧 United Kingdom - 12/08 @Config724
+  - 🇷🇺 Russia - 12/08 @Config724
+  - 🇺🇸 United States - 12/08 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
