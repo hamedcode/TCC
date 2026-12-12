@@ -20,54 +20,6 @@ dns:
   - system
 proxies:
 - name: 🇺🇸 United States - 11/29 @Config724
-  type: ss
-  server: 185.215.132.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States - 11/29 @Config724 2
-  type: vless
-  server: ipfast.kingmna.com
-  port: 443
-  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: fraboijji.global.ssl.fastly.net.
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-- name: 🇺🇸 United States - 11/29 @Config724 3
-  type: vless
-  server: ipfast.kingmna.com
-  port: 443
-  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: netherji.global.ssl.fastly.net.
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  client-fingerprint: ios
-- name: 🇺🇸 United States - 11/29 @Config724 4
-  type: vless
-  server: ipfast.kingmna.com
-  port: 443
-  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: finalnsdger.global.ssl.fastly.net.
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  client-fingerprint: chrome
-- name: 🇺🇸 United States - 11/29 @Config724 5
   type: vless
   server: ipfast.kingmna.com
   port: 443
@@ -80,7 +32,7 @@ proxies:
       Host: nazunidi375.global.ssl.fastly.net.
   tls: true
   servername: cdn.akamai.steamstatic.com
-- name: 🇺🇸 United States - 11/29 @Config724 6
+- name: 🇺🇸 United States - 11/29 @Config724 2
   type: vless
   server: ipfast.kingmna.com
   port: 443
@@ -526,6 +478,42 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
+- name: 🇺🇸 United States - 12/12 @Config724
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+- name: 🇺🇦 Ukraine - 12/12 @Config724
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇺 Russia - 12/12 @Config724
+  type: vless
+  server: 87.242.127.127
+  port: 15297
+  uuid: 5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  tls: true
+  servername: it.amplik.net
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  - http/1.1
+- name: 🇸🇬 Singapore - 12/12 @Config724
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -534,10 +522,6 @@ proxy-groups:
   - DIRECT
   - 🇺🇸 United States - 11/29 @Config724
   - 🇺🇸 United States - 11/29 @Config724 2
-  - 🇺🇸 United States - 11/29 @Config724 3
-  - 🇺🇸 United States - 11/29 @Config724 4
-  - 🇺🇸 United States - 11/29 @Config724 5
-  - 🇺🇸 United States - 11/29 @Config724 6
   - 🇫🇮 Finland - 11/29 @Config724
   - 🇫🇮 Finland - 11/30 @Config724
   - 🇵🇱 Poland - 12/04 @Config724
@@ -581,15 +565,15 @@ proxy-groups:
   - 🇬🇧 United Kingdom - 12/11 @Config724 7
   - 🇳🇱 The Netherlands - 12/11 @Config724
   - 🇬🇧 United Kingdom - 12/11 @Config724 8
+  - 🇺🇸 United States - 12/12 @Config724
+  - 🇺🇦 Ukraine - 12/12 @Config724
+  - 🇷🇺 Russia - 12/12 @Config724
+  - 🇸🇬 Singapore - 12/12 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
   - 🇺🇸 United States - 11/29 @Config724
   - 🇺🇸 United States - 11/29 @Config724 2
-  - 🇺🇸 United States - 11/29 @Config724 3
-  - 🇺🇸 United States - 11/29 @Config724 4
-  - 🇺🇸 United States - 11/29 @Config724 5
-  - 🇺🇸 United States - 11/29 @Config724 6
   - 🇫🇮 Finland - 11/29 @Config724
   - 🇫🇮 Finland - 11/30 @Config724
   - 🇵🇱 Poland - 12/04 @Config724
@@ -633,6 +617,10 @@ proxy-groups:
   - 🇬🇧 United Kingdom - 12/11 @Config724 7
   - 🇳🇱 The Netherlands - 12/11 @Config724
   - 🇬🇧 United Kingdom - 12/11 @Config724 8
+  - 🇺🇸 United States - 12/12 @Config724
+  - 🇺🇦 Ukraine - 12/12 @Config724
+  - 🇷🇺 Russia - 12/12 @Config724
+  - 🇸🇬 Singapore - 12/12 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
