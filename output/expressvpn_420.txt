@@ -1,1 +1,0 @@
-vless://c461fb4d-891e-41a4-a1ce-b5434593e750@sub.qazrel.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.bTSt5tPOP5hSDArL_CwUfjCx3kCLjYy2MicFE6bRVxs&headerType=none&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%40EXPRESSVPN_420
