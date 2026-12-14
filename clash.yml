@@ -19,19 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇳🇱 The Netherlands - 12/05 @Config724
-  type: vless
-  server: 94.228.222.89
-  port: 443
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇬🇧 United Kingdom - 12/05 @Config724
   type: ss
   server: 13.135.247.233
@@ -483,13 +470,28 @@ proxies:
   network: ws
   ws-opts:
     path: /@nkka404
+- name: 🇺🇸 United States - 12/14 @Config724
+  type: vless
+  server: 18.66.102.11
+  port: 443
+  uuid: 33bee56c-5708-417d-8f4a-2c132601a033
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d1qgbph83a8fw2.cloudfront.net
+  tls: true
+  servername: d1qgbph83a8fw2.cloudfront.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇳🇱 The Netherlands - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724 2
   - 🇩🇪 Germany - 12/05 @Config724
@@ -538,10 +540,10 @@ proxy-groups:
   - 🇫🇷 France - 12/13 @Config724
   - 🇳🇱 The Netherlands - 12/13 @Config724
   - 🇺🇸 United States - 12/13 @Config724 3
+  - 🇺🇸 United States - 12/14 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇳🇱 The Netherlands - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724
   - 🇬🇧 United Kingdom - 12/05 @Config724 2
   - 🇩🇪 Germany - 12/05 @Config724
@@ -590,6 +592,7 @@ proxy-groups:
   - 🇫🇷 France - 12/13 @Config724
   - 🇳🇱 The Netherlands - 12/13 @Config724
   - 🇺🇸 United States - 12/13 @Config724 3
+  - 🇺🇸 United States - 12/14 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
