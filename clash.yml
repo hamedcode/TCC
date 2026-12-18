@@ -21,27 +21,6 @@ dns:
 proxies:
 - name: 🇬🇧 United Kingdom - 12/05 @Config724
   type: ss
-  server: 18.134.246.224
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 Germany - 12/05 @Config724
-  type: ss
-  server: 35.158.143.139
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/05 @Config724 2
-  type: ss
-  server: 13.40.153.225
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/05 @Config724 3
-  type: ss
   server: 13.135.66.202
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
@@ -79,7 +58,7 @@ proxies:
   servername: fi-1.udpstream.shop
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇬🇧 United Kingdom - 12/05 @Config724 4
+- name: 🇬🇧 United Kingdom - 12/05 @Config724 2
   type: vless
   server: 136.148.83.69
   port: 443
@@ -489,6 +468,32 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: 🇬🇧 United Kingdom - 12/17 @Config724
+  type: trojan
+  server: 31.76.102.62
+  port: 443
+  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0
+    short-id: 43dcff53849b81e6
+  sni: static.anmbl.com
+  client-fingerprint: chrome
+- name: 🇫🇮 Finland - 12/17 @Config724
+  type: vless
+  server: 467753211adhhd26433.panlora.ir
+  port: 3390
+  uuid: 1cb82b51-4949-4f59-93b7-d51052454c9a
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
+    short-id: 9791feaccc1ca4d8
+  servername: www.hetzner.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -496,13 +501,10 @@ proxy-groups:
   - ♻️ Auto
   - DIRECT
   - 🇬🇧 United Kingdom - 12/05 @Config724
-  - 🇩🇪 Germany - 12/05 @Config724
-  - 🇬🇧 United Kingdom - 12/05 @Config724 2
-  - 🇬🇧 United Kingdom - 12/05 @Config724 3
   - 🇨🇦 Canada - 12/05 @Config724
   - 🇧🇬 Bulgaria - 12/05 @Config724
   - 🇦🇺 Australia - 12/05 @Config724
-  - 🇬🇧 United Kingdom - 12/05 @Config724 4
+  - 🇬🇧 United Kingdom - 12/05 @Config724 2
   - 🇩🇪 Germany - 12/06 @Config724
   - 🇬🇧 United Kingdom - 12/08 @Config724
   - 🇷🇺 Russia - 12/08 @Config724
@@ -544,17 +546,16 @@ proxy-groups:
   - 🇺🇸 United States - 12/13 @Config724 3
   - 🇺🇸 United States - 12/14 @Config724
   - 🇺🇸 United States - 12/16 @Config724
+  - 🇬🇧 United Kingdom - 12/17 @Config724
+  - 🇫🇮 Finland - 12/17 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
   - 🇬🇧 United Kingdom - 12/05 @Config724
-  - 🇩🇪 Germany - 12/05 @Config724
-  - 🇬🇧 United Kingdom - 12/05 @Config724 2
-  - 🇬🇧 United Kingdom - 12/05 @Config724 3
   - 🇨🇦 Canada - 12/05 @Config724
   - 🇧🇬 Bulgaria - 12/05 @Config724
   - 🇦🇺 Australia - 12/05 @Config724
-  - 🇬🇧 United Kingdom - 12/05 @Config724 4
+  - 🇬🇧 United Kingdom - 12/05 @Config724 2
   - 🇩🇪 Germany - 12/06 @Config724
   - 🇬🇧 United Kingdom - 12/08 @Config724
   - 🇷🇺 Russia - 12/08 @Config724
@@ -596,6 +597,8 @@ proxy-groups:
   - 🇺🇸 United States - 12/13 @Config724 3
   - 🇺🇸 United States - 12/14 @Config724
   - 🇺🇸 United States - 12/16 @Config724
+  - 🇬🇧 United Kingdom - 12/17 @Config724
+  - 🇫🇮 Finland - 12/17 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
