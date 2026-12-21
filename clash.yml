@@ -19,107 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇬🇧 United Kingdom - 12/18 @Config724
-  type: ss
-  server: 82.38.31.187
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 2
-  type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 3
-  type: ss
-  server: 82.38.31.199
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 4
-  type: ss
-  server: 82.38.31.176
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 5
-  type: ss
-  server: 82.38.31.183
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 6
-  type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 7
-  type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 8
-  type: ss
-  server: 82.38.31.61
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 9
-  type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 10
-  type: vless
-  server: xjg4zfya30.nextcloud.slowcozy.app
-  port: 443
-  uuid: 1faf34a0-4182-73c4-9db7-545d5ed49723
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ
-    short-id: 3c49
-  servername: usw.org
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇬🇧 United Kingdom - 12/18 @Config724 11
-  type: trojan
-  server: 31.76.102.62
-  port: 443
-  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0
-    short-id: 43dcff53849b81e6
-  sni: static.anmbl.com
-  client-fingerprint: firefox
-- name: 🇭🇰 Hong Kong - 12/18 @Config724
-  type: vless
-  server: 178.94.237.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
 - name: 🇮🇷 Iran - 12/18 @Config724
   type: vless
   server: cache.loyalsmile.net
@@ -450,24 +349,132 @@ proxies:
     headers:
       Host:
       - play.googleapis.com/?Telegram---mehrosaboran
+- name: 🇮🇷 Iran - 12/20 @Config724
+  type: vless
+  server: fatht.netbazshop.ir
+  port: 2083
+  uuid: 74161b23-1dd4-421a-921c-6692c5e4209c
+  udp: true
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: stream-up
+    x-padding-bytes: 100-1000
+    x-padding-obfs-mode: true
+  tls: true
+  servername: ssl.netbazshop.ir
+  client-fingerprint: firefox
+- name: 🇫🇷 France - 12/20 @Config724 2
+  type: vmess
+  server: 95.215.201.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇿🇦 South Africa - 12/21 @Config724
+  type: vmess
+  server: 185.230.230.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 United States - 12/21 @Config724
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/21 @Config724
+  type: vless
+  server: 82.152.192.101
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇷🇺 Russia - 12/21 @Config724
+  type: vless
+  server: 188.191.111.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇷🇺 Russia - 12/21 @Config724 2
+  type: vless
+  server: 188.191.111.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇬🇧 United Kingdom - 12/21 @Config724 2
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/21 @Config724 3
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/21 @Config724 4
+  type: ss
+  server: 82.38.31.61
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇩🇰 Denmark - 12/21 @Config724
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain - 12/21 @Config724
+  type: vmess
+  server: 217.216.242.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇬🇧 United Kingdom - 12/18 @Config724
-  - 🇬🇧 United Kingdom - 12/18 @Config724 2
-  - 🇬🇧 United Kingdom - 12/18 @Config724 3
-  - 🇬🇧 United Kingdom - 12/18 @Config724 4
-  - 🇬🇧 United Kingdom - 12/18 @Config724 5
-  - 🇬🇧 United Kingdom - 12/18 @Config724 6
-  - 🇬🇧 United Kingdom - 12/18 @Config724 7
-  - 🇬🇧 United Kingdom - 12/18 @Config724 8
-  - 🇬🇧 United Kingdom - 12/18 @Config724 9
-  - 🇬🇧 United Kingdom - 12/18 @Config724 10
-  - 🇬🇧 United Kingdom - 12/18 @Config724 11
-  - 🇭🇰 Hong Kong - 12/18 @Config724
   - 🇮🇷 Iran - 12/18 @Config724
   - 🇬🇧 United Kingdom - 12/19 @Config724
   - 🇬🇧 United Kingdom - 12/19 @Config724 2
@@ -506,21 +513,21 @@ proxy-groups:
   - 🇮🇪 Ireland - 12/20 @Config724 3
   - 🇺🇦 Ukraine - 12/20 @Config724
   - 🇺🇸 United States - 12/20 @Config724
+  - 🇮🇷 Iran - 12/20 @Config724
+  - 🇫🇷 France - 12/20 @Config724 2
+  - 🇿🇦 South Africa - 12/21 @Config724
+  - 🇺🇸 United States - 12/21 @Config724
+  - 🇬🇧 United Kingdom - 12/21 @Config724
+  - 🇷🇺 Russia - 12/21 @Config724
+  - 🇷🇺 Russia - 12/21 @Config724 2
+  - 🇬🇧 United Kingdom - 12/21 @Config724 2
+  - 🇬🇧 United Kingdom - 12/21 @Config724 3
+  - 🇬🇧 United Kingdom - 12/21 @Config724 4
+  - 🇩🇰 Denmark - 12/21 @Config724
+  - 🇪🇸 Spain - 12/21 @Config724
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇬🇧 United Kingdom - 12/18 @Config724
-  - 🇬🇧 United Kingdom - 12/18 @Config724 2
-  - 🇬🇧 United Kingdom - 12/18 @Config724 3
-  - 🇬🇧 United Kingdom - 12/18 @Config724 4
-  - 🇬🇧 United Kingdom - 12/18 @Config724 5
-  - 🇬🇧 United Kingdom - 12/18 @Config724 6
-  - 🇬🇧 United Kingdom - 12/18 @Config724 7
-  - 🇬🇧 United Kingdom - 12/18 @Config724 8
-  - 🇬🇧 United Kingdom - 12/18 @Config724 9
-  - 🇬🇧 United Kingdom - 12/18 @Config724 10
-  - 🇬🇧 United Kingdom - 12/18 @Config724 11
-  - 🇭🇰 Hong Kong - 12/18 @Config724
   - 🇮🇷 Iran - 12/18 @Config724
   - 🇬🇧 United Kingdom - 12/19 @Config724
   - 🇬🇧 United Kingdom - 12/19 @Config724 2
@@ -559,6 +566,18 @@ proxy-groups:
   - 🇮🇪 Ireland - 12/20 @Config724 3
   - 🇺🇦 Ukraine - 12/20 @Config724
   - 🇺🇸 United States - 12/20 @Config724
+  - 🇮🇷 Iran - 12/20 @Config724
+  - 🇫🇷 France - 12/20 @Config724 2
+  - 🇿🇦 South Africa - 12/21 @Config724
+  - 🇺🇸 United States - 12/21 @Config724
+  - 🇬🇧 United Kingdom - 12/21 @Config724
+  - 🇷🇺 Russia - 12/21 @Config724
+  - 🇷🇺 Russia - 12/21 @Config724 2
+  - 🇬🇧 United Kingdom - 12/21 @Config724 2
+  - 🇬🇧 United Kingdom - 12/21 @Config724 3
+  - 🇬🇧 United Kingdom - 12/21 @Config724 4
+  - 🇩🇰 Denmark - 12/21 @Config724
+  - 🇪🇸 Spain - 12/21 @Config724
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
