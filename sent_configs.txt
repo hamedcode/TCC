@@ -101,3 +101,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.217:8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.45:19999#🇦🇹 Austria - 12/25 @Config724
 vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6Ilx1ZDgzY1x1ZGRmOFx1ZDgzY1x1ZGRlYyBTaW5nYXBvcmUgLSAxMi8yNSBAQ29uZmlnNzI0Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ
 vless://9d2c53e5-56dd-41e0-8abb-7e6bd64d2d37@dlfrgh1.asssgaryanshop.ir:2053?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=dlfrgh1.asssgaryanshop.ir&fp=chrome&type=ws&allowInsecure=0&sni=dlfrgh1.asssgaryanshop.ir#🇮🇷 Iran - 12/25 @Config724
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#🇫🇷 France - 12/25 @Config724
