@@ -19,128 +19,6 @@ dns:
   proxy-server-nameserver:
   - system
 proxies:
-- name: 🇩🇰 Denmark - 12/21 @Config724
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Spain - 12/21 @Config724
-  type: vmess
-  server: 217.216.242.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 🏳️ Unknown - 12/21 @Config724
-  type: vmess
-  server: US032024.ssgreen.org
-  port: 443
-  uuid: 124b31ea-42e6-44cd-9f8a-460c1c681a18
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US032024.ssgreen.org
-  tls: true
-  servername: US032024.ssgreen.org
-- name: 🇬🇧 United Kingdom - 12/21 @Config724
-  type: ss
-  server: 52.56.178.125
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇮🇪 Ireland - 12/21 @Config724
-  type: ss
-  server: 54.195.167.96
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: v97Hz5ediHp2BrJcq5Vknn10Xw6w/Lz/q7xQ3+/mCj8=
-  udp: true
-- name: 🇮🇪 Ireland - 12/21 @Config724 2
-  type: ss
-  server: 34.254.181.47
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hybBW4Fw1GRThdekWTD3aPrrgno41Ivj6k+cjQTy8aA=
-  udp: true
-- name: 🇮🇪 Ireland - 12/21 @Config724 3
-  type: ss
-  server: 108.129.170.145
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: wZz7goSzOWaLvfTMtXcfkCmsXpRJA60yl6Reo8UzKMo=
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/21 @Config724 2
-  type: ss
-  server: 3.9.132.224
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 Germany - 12/21 @Config724
-  type: ss
-  server: 3.76.248.46
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇮🇪 Ireland - 12/21 @Config724 4
-  type: ss
-  server: 34.243.61.14
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: fm8CL5jyZM9rt9PW1BLZjVQUvhtm5fZo0v9bFn4EYwg=
-  udp: true
-- name: 🇩🇪 Germany - 12/21 @Config724 2
-  type: ss
-  server: 35.156.124.126
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇬🇧 United Kingdom - 12/21 @Config724 3
-  type: ss
-  server: 18.130.66.14
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇮🇷 Iran - 12/21 @Config724
-  type: vless
-  server: login.arakphone.ir
-  port: 9742
-  uuid: bbde095d-64f5-45f3-a7a7-385b8f6abd36
-  udp: true
-  encryption: mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA
-  tls: true
-  reality-opts:
-    public-key: 9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU
-    short-id: be5d601ac81c8bfa
-  servername: aparat.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇩🇪 Germany - 12/22 @Config724
-  type: vless
-  server: 176.97.212.22
-  port: 2939
-  uuid: 80151b41-efeb-4ff0-ac0f-240f7a4ea2c1
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: gtmwolmeUKzutk22lFChm3hDSglvoetv6c0O9HI4PEg
-    short-id: 24b72dfad10582a7
-  servername: alanchand.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇬🇧 United Kingdom - 12/22 @Config724
   type: ss
   server: 18.169.167.139
@@ -388,26 +266,140 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
+- name: 🇦🇹 Austria - 12/25 @Config724
+  type: ss
+  server: 154.47.19.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 Singapore - 12/25 @Config724
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇮🇷 Iran - 12/25 @Config724
+  type: vless
+  server: dlfrgh1.asssgaryanshop.ir
+  port: 2053
+  uuid: 9d2c53e5-56dd-41e0-8abb-7e6bd64d2d37
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dlfrgh1.asssgaryanshop.ir
+  tls: true
+  servername: dlfrgh1.asssgaryanshop.ir
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+- name: 🇫🇷 France - 12/25 @Config724
+  type: ss
+  server: 51.77.144.182
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: mfhq1kdsuyy55inq
+  udp: true
+- name: 🇮🇪 Ireland - 12/26 @Config724
+  type: vless
+  server: 52.210.159.34
+  port: 443
+  uuid: 9dd9257b-60a9-4f6d-82e8-a24674aa1f86
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=s6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg
+  tls: true
+  servername: aws77-6ead.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+- name: 🇬🇧 United Kingdom - 12/26 @Config724
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/26 @Config724 2
+  type: vless
+  server: 18.171.108.153
+  port: 443
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+- name: 🇺🇸 United States - 12/26 @Config724
+  type: vless
+  server: 162.208.127.102
+  port: 443
+  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ
+    short-id: f8f4b284
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 Germany - 12/26 @Config724
+  type: ss
+  server: 79.127.141.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/26 @Config724 3
+  type: ss
+  server: 82.38.31.220
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/26 @Config724 4
+  type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/26 @Config724 5
+  type: ss
+  server: 82.38.31.202
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/26 @Config724 6
+  type: ss
+  server: 82.38.31.215
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom - 12/26 @Config724 7
+  type: ss
+  server: 82.38.31.195
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
   proxies:
   - ♻️ Auto
   - DIRECT
-  - 🇩🇰 Denmark - 12/21 @Config724
-  - 🇪🇸 Spain - 12/21 @Config724
-  - 🏳️ Unknown - 12/21 @Config724
-  - 🇬🇧 United Kingdom - 12/21 @Config724
-  - 🇮🇪 Ireland - 12/21 @Config724
-  - 🇮🇪 Ireland - 12/21 @Config724 2
-  - 🇮🇪 Ireland - 12/21 @Config724 3
-  - 🇬🇧 United Kingdom - 12/21 @Config724 2
-  - 🇩🇪 Germany - 12/21 @Config724
-  - 🇮🇪 Ireland - 12/21 @Config724 4
-  - 🇩🇪 Germany - 12/21 @Config724 2
-  - 🇬🇧 United Kingdom - 12/21 @Config724 3
-  - 🇮🇷 Iran - 12/21 @Config724
-  - 🇩🇪 Germany - 12/22 @Config724
   - 🇬🇧 United Kingdom - 12/22 @Config724
   - 🇬🇧 United Kingdom - 12/23 @Config724
   - 🇩🇪 Germany - 12/23 @Config724
@@ -440,23 +432,23 @@ proxy-groups:
   - 🇬🇧 United Kingdom - 12/25 @Config724 9
   - 🇬🇧 United Kingdom - 12/25 @Config724 10
   - 🇬🇧 United Kingdom - 12/25 @Config724 11
+  - 🇦🇹 Austria - 12/25 @Config724
+  - 🇸🇬 Singapore - 12/25 @Config724
+  - 🇮🇷 Iran - 12/25 @Config724
+  - 🇫🇷 France - 12/25 @Config724
+  - 🇮🇪 Ireland - 12/26 @Config724
+  - 🇬🇧 United Kingdom - 12/26 @Config724
+  - 🇬🇧 United Kingdom - 12/26 @Config724 2
+  - 🇺🇸 United States - 12/26 @Config724
+  - 🇩🇪 Germany - 12/26 @Config724
+  - 🇬🇧 United Kingdom - 12/26 @Config724 3
+  - 🇬🇧 United Kingdom - 12/26 @Config724 4
+  - 🇬🇧 United Kingdom - 12/26 @Config724 5
+  - 🇬🇧 United Kingdom - 12/26 @Config724 6
+  - 🇬🇧 United Kingdom - 12/26 @Config724 7
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🇩🇰 Denmark - 12/21 @Config724
-  - 🇪🇸 Spain - 12/21 @Config724
-  - 🏳️ Unknown - 12/21 @Config724
-  - 🇬🇧 United Kingdom - 12/21 @Config724
-  - 🇮🇪 Ireland - 12/21 @Config724
-  - 🇮🇪 Ireland - 12/21 @Config724 2
-  - 🇮🇪 Ireland - 12/21 @Config724 3
-  - 🇬🇧 United Kingdom - 12/21 @Config724 2
-  - 🇩🇪 Germany - 12/21 @Config724
-  - 🇮🇪 Ireland - 12/21 @Config724 4
-  - 🇩🇪 Germany - 12/21 @Config724 2
-  - 🇬🇧 United Kingdom - 12/21 @Config724 3
-  - 🇮🇷 Iran - 12/21 @Config724
-  - 🇩🇪 Germany - 12/22 @Config724
   - 🇬🇧 United Kingdom - 12/22 @Config724
   - 🇬🇧 United Kingdom - 12/23 @Config724
   - 🇩🇪 Germany - 12/23 @Config724
@@ -489,6 +481,20 @@ proxy-groups:
   - 🇬🇧 United Kingdom - 12/25 @Config724 9
   - 🇬🇧 United Kingdom - 12/25 @Config724 10
   - 🇬🇧 United Kingdom - 12/25 @Config724 11
+  - 🇦🇹 Austria - 12/25 @Config724
+  - 🇸🇬 Singapore - 12/25 @Config724
+  - 🇮🇷 Iran - 12/25 @Config724
+  - 🇫🇷 France - 12/25 @Config724
+  - 🇮🇪 Ireland - 12/26 @Config724
+  - 🇬🇧 United Kingdom - 12/26 @Config724
+  - 🇬🇧 United Kingdom - 12/26 @Config724 2
+  - 🇺🇸 United States - 12/26 @Config724
+  - 🇩🇪 Germany - 12/26 @Config724
+  - 🇬🇧 United Kingdom - 12/26 @Config724 3
+  - 🇬🇧 United Kingdom - 12/26 @Config724 4
+  - 🇬🇧 United Kingdom - 12/26 @Config724 5
+  - 🇬🇧 United Kingdom - 12/26 @Config724 6
+  - 🇬🇧 United Kingdom - 12/26 @Config724 7
   url: https://www.gstatic.com/generate_204
   interval: 300
   lazy: false
