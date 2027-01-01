@@ -1,2 +1,1 @@
-vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=2c#%40bored_vpn
-vless://chudlifeview@31.15.17.114:8443?security=reality&encryption=none&pbk=4Ia-5LZG79Fmj8k4Gmz6QLlkQrVhSJsHDrQwIwq6nXo&headerType=none&fp=chrome&spx=%2Fb4d7a9f83d83940&type=tcp&sni=blog.api.www.cloudflare.com&sid=5e6e64e945#%40bored_vpn
+vless://7e3b3023-50f1-41ec-9830-379e19e09ee5@panel.programming-gaming.com:43586?security=reality&encryption=none&pbk=SuSn1uN5qEBgSDLtUIz7YqHPB3peoVJWlW9tVKV3BnA&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=b0f5e3d1e4f674eb#%40bored_vpn
