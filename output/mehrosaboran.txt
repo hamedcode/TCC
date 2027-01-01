@@ -1,7 +1,2 @@
-vless://chudlifeview@31.15.17.114:8443?security=reality&encryption=none&pbk=4Ia-5LZG79Fmj8k4Gmz6QLlkQrVhSJsHDrQwIwq6nXo&headerType=none&fp=chrome&spx=%2Fb4d7a9f83d83940&type=tcp&sni=blog.api.www.cloudflare.com&sid=5e6e64e945#%40bored_vpn
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.159.210.193:443#%40bored_vpn
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6U1dNVUdwZm42aDN1aXpnT2tTSy85QlNqajVqS3ZoeUdaNVlzRVQ3SGtDcz0@18.203.223.214:443#%40bored_vpn
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.193.89.93:443#%40bored_vpn
 vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=2c#%40bored_vpn
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0@18.192.58.30:443#%40bored_vpn
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.157.47:443#%40bored_vpn
+vless://chudlifeview@31.15.17.114:8443?security=reality&encryption=none&pbk=4Ia-5LZG79Fmj8k4Gmz6QLlkQrVhSJsHDrQwIwq6nXo&headerType=none&fp=chrome&spx=%2Fb4d7a9f83d83940&type=tcp&sni=blog.api.www.cloudflare.com&sid=5e6e64e945#%40bored_vpn
