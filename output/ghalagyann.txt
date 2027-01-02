@@ -1,1 +1,2 @@
-vless://1c6aa46c-c022-44b5-8afc-848f39716f15@fi1.preghost.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none=-@ghalagyann---@ghalagyann---@ghalagyann---@ghalagyann---@ghalagyann---@ghalagyann&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fi.darkvpn.info#@ghalagyann
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiN1ZrTXJvSmVLelhwWGxiaXp0MldaOGVrM05uTmRGTw@87.107.127.156:11644#@ghalagyann
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiN1ZrTXJvSmVLelhwWGxiaXp0MldaOGVrM05uTmRGTw@87.107.127.156:11644?#@ghalagyann

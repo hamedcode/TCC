@@ -1,0 +1,1 @@
+vless://39e22008-15fc-4c0b-a2b0-0fb163fa5e29@routmout.asan-ps.ir:8080?type=xhttp&security=none&sni=routmout.asan-ps.ir&path=%2Fassets&host=myket.ir&mode=stream-up&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D#%40Antifilterjadid+-+%D9%85%D9%88%D9%82%D8%AA%C2%B9
